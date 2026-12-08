@@ -7,6 +7,7 @@
 | 文档 | 用途 |
 |---|---|
 | [范围说明](guides/scope.md) | 当前产品边界及核心验收；先于程序修改提交 |
+| [操作手册](guides/操作手册.md) | 安装、命令行、图形工作台、指令集配置与常见问题 |
 | [SRS v1.2](specs/requirements/SRS-v1.2.md) | 通用需求基线 |
 | [SRS v1.4](specs/requirements/SRS-v1.4-scope.md) | 当前范围修订，覆盖默认行为和冲突项 |
 | [SDD v1.1](specs/design/SDD-v1.1.md) | 编译器设计基线 |

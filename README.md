@@ -277,6 +277,19 @@ python -m venv .venv
 .\check.cmd
 ```
 
+### 免安装的可执行程序
+
+不想装 Python/PySide6 时，可构建单文件程序：
+
+```powershell
+.\tools\build_exe.ps1
+.\dist\mycc.exe --version
+.\dist\mycc.exe examples\logisim\knapsack.c --target logisim --logisim -o build\knapsack.asm
+.\dist\mycc.exe --gui
+```
+
+产物 `dist\mycc.exe` 约 44 MB，内含编译内核、运行时库与 Qt 平台插件，可脱离仓库单独复制运行。构建需要 PyInstaller（`pip install pyinstaller`），当前用 6.22.3 验证。完整操作说明见 [操作手册](docs/guides/操作手册.md)。
+
 根目录 `.cmd` 自动优先使用本仓库 `.venv`；若 `.venv` 存在但没有 PySide6，`launch.cmd`/`scripts/launch.ps1` 会自动回退到系统 `python`。其余命令中的 `python` 指当前终端解释器；未激活环境时可替换为 `.\.venv\Scripts\python`。PowerShell 入口为 `scripts/launch.ps1`、`scripts/check.ps1`。若系统限制执行 `.ps1`，直接使用 `.cmd`，无需修改系统策略。
 
 ## 目录结构
